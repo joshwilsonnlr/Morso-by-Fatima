@@ -40,7 +40,7 @@ Open `index.html` in any browser or enable **GitHub Pages** (Settings → Pages 
 
 ## Order Contact
 
-WhatsApp / Phone: **0321-480-6676**
+WhatsApp / Phone: **0316-680-8498**
 
 Delivery zones: Gulberg • Johar Town • DHA • Model Town
 
