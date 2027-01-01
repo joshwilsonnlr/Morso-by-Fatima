@@ -42,7 +42,8 @@ Open `index.html` in any browser or enable **GitHub Pages** (Settings → Pages 
 
 WhatsApp / Phone: **0316-680-8498**
 
-Delivery zones: Gulberg • Johar Town • DHA • Model Town
+**Services:** Takeaway & Delivery only  
+**Delivery zones:** Gulberg • Model Town • Walton
 
 ---
 
